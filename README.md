@@ -6,7 +6,7 @@ Welcome to NewsWave-App! This is a modern news application built for Android, ut
 
 ## News API
 
-News-App utilizes the [News API](https://newsdata.io/blog/news-api-for-android/) to fetch the latest news articles from various sources. The News API provides a comprehensive database of news articles from around the world, allowing our app to deliver up-to-date and relevant content to users.
+NewsWave utilizes the [News API](https://newsdata.io/blog/news-api-for-android/) to fetch the latest news articles from various sources. The News API provides a comprehensive database of news articles from around the world, allowing our app to deliver up-to-date and relevant content to users.
 
 For more information on how to integrate the News API into your Android app, please refer to the [News API Documentation](https://newsdata.io/docs/news-api).
 
@@ -31,7 +31,7 @@ For more information on how to integrate the News API into your Android app, ple
 
 
 ## Architecture
-News-App follows a clean architecture pattern, utilizing MVVM (Model-View-ViewModel) with a repository pattern for data management, and employing Android Architecture Components for a robust app structure.
+NewsWave follows a clean architecture pattern, utilizing MVVM (Model-View-ViewModel) with a repository pattern for data management, and employing Android Architecture Components for a robust app structure.
 <p align="center">
 <img src="https://th.bing.com/th/id/OIP.RboNE1JcU4rpMKiEA-4mAgHaFj?rs=1&pid=ImgDetMain.png"  />  
 </p>
@@ -46,7 +46,7 @@ News-App follows a clean architecture pattern, utilizing MVVM (Model-View-ViewMo
 
 ### Room
 - **Description**: Room is an SQLite object mapping library that simplifies database operations in Android apps. It provides an abstraction layer over SQLite, making it easy to work with structured data.
-- **Link**: [Room GitHub Repository](https://developer.android.com/topic/libraries/architecture/room)
+- **Link**: [Android Room Documentation](https://developer.android.com/topic/libraries/architecture/room)
 
 ### Retrofit
 - **Description**: Retrofit is a type-safe HTTP client for Android and Java, which simplifies the process of making network requests and parsing JSON responses. It is widely used for accessing RESTful APIs.
@@ -70,9 +70,15 @@ News-App follows a clean architecture pattern, utilizing MVVM (Model-View-ViewMo
 
 To set up and run NewsWave-App on your local machine, follow these steps:
 
-1. Clone this repository.
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/azadevs/NewsWave.git
+   ```
 2. Register for an API key on [News API](https://newsdata.io/blog/news-api-for-android/) to access the news articles. 
 3. Open the project in Android Studio.
 4. In the project's root directory, create a file named `local.properties`.
-5. Inside `local.properties`, add the following line with your News API key: Replace `YOUR_API_KEY_HERE` with your actual News API key.
+5. Inside `local.properties`, add your News API key:
+   ```properties
+   API_KEY=YOUR_API_KEY_HERE
+   ```
 6. Build and run the app on an Android device or emulator.
